@@ -1,0 +1,51 @@
+<circuit version="1.0.0-SR1" rev="1402" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="mega32-1" mainComp="false" Show_id="true" Show_Val="false" Pos="852,492" rotation="0" hflip="1" vflip="1" label="mega32-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="16 MHz" Program="D:/ATmega32/WAVEMODULATION/build_wavemode/wavemode.hex" Auto_Load="false" Rst_enabled="true" Ext_Osc="false" Wdt_enabled="false" />
+
+<item itemtype="Capacitor" CircId="Capacitor-2" mainComp="false" ShowProp="Capacitance" Show_id="false" Show_Val="true" Pos="744,616" rotation="-90" hflip="1" vflip="1" label="Capacitor-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Capacitance="10 µF" Resistance="1e-06 Ω" InitVolt="0 V" AutoStep="0 _Steps" />
+
+<item itemtype="Ground" CircId="Ground-4" mainComp="false" Show_id="false" Show_Val="false" Pos="744,704" rotation="0" hflip="1" vflip="1" label="Ground-4" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-5" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="684,452" rotation="0" hflip="1" vflip="1" label="Rail-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Switch" CircId="Switch-7" mainComp="false" Show_id="false" Show_Val="false" Pos="680,660" rotation="-90" hflip="1" vflip="1" label="Switch-7" idLabPos="-12,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" DT="false" Poles="1 _Poles" />
+
+<item itemtype="Resistor" CircId="Resistor-8" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="752,512" rotation="-90" hflip="1" vflip="1" label="Resistor-8" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-21" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="1004,508" rotation="0" hflip="1" vflip="1" label="Resistor-21" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Ground" CircId="Ground-22" mainComp="false" Show_id="false" Show_Val="false" Pos="1108,584" rotation="0" hflip="1" vflip="1" label="Ground-22" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Led" CircId="Led-23" mainComp="false" Show_id="false" Show_Val="false" Pos="1048,508" rotation="0" hflip="1" vflip="1" label="Led-23" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="0.03 A" Resistance="0.6 Ω" />
+
+<item itemtype="Node" CircId="Node-13" mainComp="false" Pos="752,560" />
+
+<item itemtype="Node" CircId="Node-16" mainComp="false" Pos="744,676" />
+
+<item itemtype="Node" CircId="Node-18" mainComp="false" Pos="752,580" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="Rail-5-outnod" endpinid="Resistor-8-rPin" pointList="700,452,752,452,752,496" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="Resistor-8-lPin" endpinid="Node-13-0" pointList="752,528,752,560" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="Capacitor-2-lPin" endpinid="Node-16-0" pointList="744,632,744,676" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="Switch-7-switch0pinN" endpinid="Node-13-1" pointList="680,644,680,560,752,560" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="Node-13-2" endpinid="Node-18-0" pointList="752,560,752,580" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="Switch-7-pinP0" endpinid="Node-16-1" pointList="680,676,744,676" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="Node-16-2" endpinid="Ground-4-Gnd" pointList="744,676,744,688" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="Node-18-2" endpinid="Capacitor-2-rPin" pointList="752,580,752,600,744,600" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="Node-18-1" endpinid="mega32-1-RST" pointList="752,580,808,580,808,564,844,564" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="Resistor-21-rPin" endpinid="Led-23-lPin" pointList="1020,508,1032,508" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="mega32-1-PORTB3" endpinid="Resistor-21-lPin" pointList="844,524,812,524,812,460,944,460,944,508,988,508" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="Led-23-rPin" endpinid="Ground-22-Gnd" pointList="1064,508,1108,508,1108,568" />
+
+</circuit>
